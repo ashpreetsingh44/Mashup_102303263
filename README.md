@@ -1,6 +1,9 @@
 # Mashup Application
--Name : Ashpreet Singh
--Roll no : 102303263
+
+Name : Ashpreet Singh
+
+Roll no : 102303263
+
 This project implements a Mashup application as part of the assignment.
 
 ## Program 1: Command Line Mashup
